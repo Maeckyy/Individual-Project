@@ -4,6 +4,18 @@
 
 Can digital-footprint data (e-wallet flows, bill payments, ride-hailing ratings, QRIS sales) replace the payslip in Indonesian mortgage (KPR) underwriting for the **85.7 million informal workers** (57.9% of employment, BPS Aug-2026)?
 
+![Cover slide](deck/preview/slide-01.png)
+
+## Presentation
+
+* **[Download the PowerPoint deck (20 slides, with speaker notes)](deck/Inclusive_Digital_KPR.pptx)**
+* **[View the slides in your browser (PDF)](deck/Inclusive_Digital_KPR.pdf)**
+
+| | |
+|---|---|
+| ![Background](deck/preview/slide-03.png) | ![Model comparison](deck/preview/slide-13.png) |
+| ![Economic evaluation](deck/preview/slide-16.png) | ![Prediction](deck/preview/slide-17.png) |
+
 ## Key results (test set, n = 1,500)
 
 | Model | CV AUC | Test AUC [95% CI] | KS | PR-AUC | Brier | Profit (Rp bn) |
@@ -29,7 +41,7 @@ src/analysis.py             EDA → 5 models → evaluation → prediction & for
 Inclusive_Digital_KPR.ipynb notebook version of the full pipeline
 figures/                    all charts (PNG)
 outputs/                    model_comparison.csv, results.json, importance, fairness
-deck/                       presentation (.pptx) and its generator
+deck/                       presentation (.pptx + PDF), slide previews, generator & artwork
 ```
 
 ## Reproduce
