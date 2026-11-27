@@ -1,0 +1,295 @@
+{
+  "n": 6000,
+  "default_rate": 0.1215,
+  "missing_pct": {
+    "ewallet_txn_month": 3.2,
+    "bill_ontime_rate": 3.0,
+    "savings_ratio": 2.6,
+    "sim_tenure_months": 3.0,
+    "platform_tenure_months": 14.7,
+    "platform_rating": 45.6,
+    "qris_revenue_share": 51.3
+  },
+  "default_by_occ": {
+    "Ride-hailing driver": 0.0877,
+    "Online seller": 0.0927,
+    "Freelancer": 0.0974,
+    "UMKM trader": 0.1014,
+    "Casual labourer": 0.2732
+  },
+  "corr_top": {
+    "bill_ontime_rate": -0.206,
+    "ewallet_inflow_m": -0.139,
+    "active_income_days": -0.107,
+    "declared_income_m": -0.101,
+    "savings_ratio": -0.101,
+    "platform_rating": -0.07,
+    "ewallet_txn_month": -0.066,
+    "platform_tenure_months": -0.066,
+    "bpjs_tk_member": -0.06,
+    "tenor_years": -0.046,
+    "dp_pct": -0.032,
+    "sim_tenure_months": -0.032,
+    "married": -0.028,
+    "qris_revenue_share": -0.009,
+    "slik_has_history": 0.016,
+    "age": 0.021,
+    "slik_bad_record": 0.034,
+    "dependents": 0.039,
+    "house_price_m": 0.053,
+    "loan_amount_m": 0.059,
+    "installment_m": 0.084,
+    "paylater_utilization": 0.087,
+    "risky_merchant_share": 0.093,
+    "paylater_late_12m": 0.097,
+    "income_volatility_cv": 0.151,
+    "dti_declared": 0.211
+  },
+  "auc_diff_best_vs_2nd": {
+    "best": "LogReg",
+    "second": "GradBoost",
+    "mean": 0.012946306248685644,
+    "ci": [
+      -0.005967684373729706,
+      0.03355894101888716
+    ],
+    "p_le0": 0.099
+  },
+  "results": {
+    "LogReg": {
+      "cv_auc_mean": 0.7933,
+      "cv_auc_sd": 0.0151,
+      "test_auc": 0.8143,
+      "gini": 0.6286,
+      "ks": 0.4851,
+      "pr_auc": 0.4943,
+      "brier": 0.0831,
+      "threshold": 0.235,
+      "accuracy": 0.868,
+      "precision": 0.4608,
+      "recall": 0.5165,
+      "f1": 0.487,
+      "approval_rate": 0.864,
+      "default_among_approved": 0.0679,
+      "profit_bn": 12.0282,
+      "tn": 1208,
+      "fp": 110,
+      "fn": 88,
+      "tp": 94,
+      "best_params": {
+        "C": 0.03
+      },
+      "auc_ci_low": 0.7794,
+      "auc_ci_high": 0.8474
+    },
+    "DecisionTree": {
+      "cv_auc_mean": 0.7405,
+      "cv_auc_sd": 0.0213,
+      "test_auc": 0.7656,
+      "gini": 0.5312,
+      "ks": 0.458,
+      "pr_auc": 0.3146,
+      "brier": 0.0931,
+      "threshold": 0.15,
+      "accuracy": 0.7813,
+      "precision": 0.3059,
+      "recall": 0.6319,
+      "f1": 0.4122,
+      "approval_rate": 0.7493,
+      "default_among_approved": 0.0596,
+      "profit_bn": 11.0356,
+      "tn": 1057,
+      "fp": 261,
+      "fn": 67,
+      "tp": 115,
+      "best_params": {
+        "min_samples_leaf": 100,
+        "max_depth": 6,
+        "criterion": "gini"
+      },
+      "auc_ci_low": 0.7265,
+      "auc_ci_high": 0.8023
+    },
+    "RandomForest": {
+      "cv_auc_mean": 0.7811,
+      "cv_auc_sd": 0.0158,
+      "test_auc": 0.7852,
+      "gini": 0.5705,
+      "ks": 0.4631,
+      "pr_auc": 0.4445,
+      "brier": 0.0881,
+      "threshold": 0.17,
+      "accuracy": 0.8147,
+      "precision": 0.3452,
+      "recall": 0.5879,
+      "f1": 0.435,
+      "approval_rate": 0.7933,
+      "default_among_approved": 0.063,
+      "profit_bn": 11.4361,
+      "tn": 1115,
+      "fp": 203,
+      "fn": 75,
+      "tp": 107,
+      "best_params": {
+        "min_samples_leaf": 10,
+        "max_features": "sqrt",
+        "max_depth": 14
+      },
+      "auc_ci_low": 0.7443,
+      "auc_ci_high": 0.8225
+    },
+    "GradBoost": {
+      "cv_auc_mean": 0.7822,
+      "cv_auc_sd": 0.0159,
+      "test_auc": 0.8012,
+      "gini": 0.6023,
+      "ks": 0.463,
+      "pr_auc": 0.4767,
+      "brier": 0.0839,
+      "threshold": 0.245,
+      "accuracy": 0.8753,
+      "precision": 0.4868,
+      "recall": 0.5055,
+      "f1": 0.496,
+      "approval_rate": 0.874,
+      "default_among_approved": 0.0686,
+      "profit_bn": 12.0372,
+      "tn": 1221,
+      "fp": 97,
+      "fn": 90,
+      "tp": 92,
+      "best_params": {
+        "min_samples_leaf": 80,
+        "max_iter": 500,
+        "max_depth": 3,
+        "learning_rate": 0.03,
+        "l2_regularization": 3
+      },
+      "auc_ci_low": 0.7618,
+      "auc_ci_high": 0.8378
+    },
+    "MLP": {
+      "cv_auc_mean": 0.7772,
+      "cv_auc_sd": 0.0117,
+      "test_auc": 0.8004,
+      "gini": 0.6008,
+      "ks": 0.4694,
+      "pr_auc": 0.4769,
+      "brier": 0.0844,
+      "threshold": 0.23,
+      "accuracy": 0.864,
+      "precision": 0.445,
+      "recall": 0.489,
+      "f1": 0.466,
+      "approval_rate": 0.8667,
+      "default_among_approved": 0.0715,
+      "profit_bn": 11.645,
+      "tn": 1207,
+      "fp": 111,
+      "fn": 93,
+      "tp": 89,
+      "best_params": {
+        "learning_rate_init": 0.003,
+        "hidden_layer_sizes": "(64, 32)",
+        "alpha": 0.05
+      },
+      "auc_ci_low": 0.761,
+      "auc_ci_high": 0.8355
+    }
+  },
+  "best_model": "LogReg",
+  "thr_theory": 0.18604651162790697,
+  "rule": {
+    "approval_rate": 0.7166666666666667,
+    "default_among_approved": 0.09581395348837209,
+    "profit_bn": 7.370688
+  },
+  "alt_value": {
+    "Traditional only": {
+      "auc": 0.6676366122496623,
+      "ks": 0.27093998565925725
+    },
+    "Traditional + Digital": {
+      "auc": 0.8143249011989528,
+      "ks": 0.4851006353282529
+    }
+  },
+  "importance_top10": {
+    "bill_ontime_rate": 0.0779,
+    "dti_ewallet": 0.0572,
+    "income_volatility_cv": 0.0215,
+    "risky_merchant_share": 0.015,
+    "savings_ratio": 0.0143,
+    "platform_tenure_months": 0.0118,
+    "declared_income_m": 0.0114,
+    "paylater_utilization": 0.01,
+    "active_income_days": 0.0052,
+    "tenor_years": 0.0044
+  },
+  "fairness": {
+    "approval_rate": {
+      "Casual labourer": 0.5822,
+      "Freelancer": 0.8964,
+      "Online seller": 0.9167,
+      "Ride-hailing driver": 0.932,
+      "UMKM trader": 0.9
+    },
+    "default_if_approved": {
+      "Casual labourer": 0.129,
+      "Freelancer": 0.0653,
+      "Online seller": 0.0632,
+      "Ride-hailing driver": 0.0486,
+      "UMKM trader": 0.0671
+    },
+    "rule_approval": {
+      "Casual labourer": 0.5211,
+      "Freelancer": 0.8784,
+      "Online seller": 0.8043,
+      "Ride-hailing driver": 0.6667,
+      "UMKM trader": 0.7104
+    }
+  },
+  "personas": [
+    {
+      "name": "Pak Budi \u2013 ride-hailing driver, Bekasi",
+      "installment_m": 1.2347,
+      "dti_declared": 0.2374,
+      "dti_ewallet": 0.2469,
+      "PD": 0.0086,
+      "decision": "APPROVE",
+      "trad_rule": "APPROVE"
+    },
+    {
+      "name": "Bu Sari \u2013 warung owner, Solo",
+      "installment_m": 1.1912,
+      "dti_declared": 0.361,
+      "dti_ewallet": 0.2707,
+      "PD": 0.0316,
+      "decision": "APPROVE",
+      "trad_rule": "REJECT"
+    },
+    {
+      "name": "Dimas \u2013 freelance designer, Makassar",
+      "installment_m": 1.0025,
+      "dti_declared": 0.1337,
+      "dti_ewallet": 0.179,
+      "PD": 0.8101,
+      "decision": "REJECT / review",
+      "trad_rule": "APPROVE"
+    }
+  ],
+  "forecast": {
+    "n": 2000,
+    "mean_pd": 0.12497148738371408,
+    "actual_rate": 0.1415,
+    "ml_approval": 0.8585,
+    "ml_forecast_default": 0.07917215248155741,
+    "ml_realised_default": 0.0896913220733838,
+    "rule_approval": 0.733,
+    "rule_realised_default": 0.10027285129604366,
+    "auc_new": 0.8038694328796837,
+    "ml_expected_loss_bn": 8.844396918714839,
+    "ml_loan_volume_bn": 314.26840000000004,
+    "same_risk_ml_approval": 0.904
+  }
+}
