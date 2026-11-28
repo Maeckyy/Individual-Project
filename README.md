@@ -13,6 +13,7 @@ Can digital-footprint data (e-wallet flows, bill payments, ride-hailing ratings,
 * **[Download the PowerPoint deck (20 slides, with speaker notes)](deck/Inclusive_Digital_KPR.pptx)**
 * **[View the slides in your browser (PDF)](deck/Inclusive_Digital_KPR.pdf)**
 * **[Run the full analysis in Google Colab](https://colab.research.google.com/github/Maeckyy/Individual-Project/blob/main/Inclusive_Digital_KPR_Colab.ipynb)** (~1–2 min)
+* **[Build the dataset from its sources in Google Colab](https://colab.research.google.com/github/Maeckyy/Individual-Project/blob/main/Inclusive_Digital_KPR_Sources_Colab.ipynb)**: documents every source and parameter, generates the data, checks it matches the CSV files, then runs the same analysis
 
 | | |
 |---|---|
@@ -42,6 +43,7 @@ data/                       kpr_informal_digital.csv (6,000) · new_applicants_2
 src/generate_data.py        calibrated synthetic data generator (all assumptions documented)
 src/analysis.py             EDA → 5 models → evaluation → prediction & forecast
 Inclusive_Digital_KPR_Colab.ipynb  Colab notebook: full analysis, step by step
+Inclusive_Digital_KPR_Sources_Colab.ipynb  Colab notebook: sources → data generation → analysis
 Inclusive_Digital_KPR.ipynb notebook version of the full pipeline
 figures/                    all charts (PNG)
 outputs/                    model_comparison.csv, results.json, importance, fairness
